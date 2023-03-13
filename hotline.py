@@ -9,13 +9,21 @@ import sys
 
 def print_help():
     print("USAGE")
-    print("\t./202unsold a b")
+    print("\t./203hotline [n k | d]")
     print("")
     print("DESCRIPTION")
-    print("\ta\tconstant a")
-    print("\tb\tconstant b")
+    print("\tn\tn value for the computation of C(n, k)")
+    print("\tk\tk value for the computation of C(n, k)")
+    print("\td\taverage duration of calls (in seconds)")
 
 def errorhandling():
+    if len(sys.argv) != 2 and len(sys.argv) != 3:
+        print("Error: invalid number of arguments")
+        return (84)
+    for i in range(1, len(sys.argv)):
+        if sys.argv[i].isdigit() == False:
+            print("Error: invalid arguments")
+            return (84)
     return (0)
 
 def main_hotline():
