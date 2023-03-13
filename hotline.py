@@ -6,6 +6,8 @@
 ##
 
 import sys
+from oneargs import oneargs
+from twoargs import twoargs
 
 def print_help():
     print("USAGE")
@@ -27,6 +29,10 @@ def errorhandling():
     return (0)
 
 def main_hotline():
+    if len(sys.argv) == 2:
+        oneargs(int(sys.argv[1]))
+    elif len(sys.argv) == 3:
+        twoargs(int(sys.argv[1]), int(sys.argv[2]))
     return (0)
 
 def main():
