@@ -31,7 +31,7 @@ def oneargs_bino_f(duree_appel):
     var_time_start = time.time()
 
 #Display base message
-    print("Binomial distribution:")
+    print("Binomial distribution:", end='')
 
 #Create a list of 51 elements and initialize them to 0
     list = []
