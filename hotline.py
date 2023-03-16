@@ -27,6 +27,10 @@ def errorhandling():
         if sys.argv[i].isdigit() == False:
             print("Error: invalid arguments")
             return (84)
+    if len(sys.argv) == 2:
+        if int(sys.argv[1]) == 0:
+            print("Error: invalid arguments")
+            return (84)
     return (0)
 
 def main_hotline():
