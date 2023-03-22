@@ -48,7 +48,10 @@ def oneargs_bino_f(duree_appel):
     SomSur = display_list(list)
 
 #Mathematical calculation for the overload
-    var_overload = SomSur[1] / SomSur[0] * 100
+    try:
+        var_overload = SomSur[1] / SomSur[0] * 100
+    except ZeroDivisionError:
+        var_overload = 0
     #Not done yet
 
 #Display the overload
