@@ -41,9 +41,6 @@ def oneargs_bino_f(duree_appel):
         pX =  math.comb(3500, i) * p**i * (1 - p)**(3500-i)
         list.append(pX)
 
-#Mathematical calculation into the list
-    #Not done yet
-
 #Display the list with the requestted format
     SomSur = display_list(list)
 
@@ -52,7 +49,6 @@ def oneargs_bino_f(duree_appel):
         var_overload = SomSur[1] / SomSur[0] * 100
     except ZeroDivisionError:
         var_overload = 0
-    #Not done yet
 
 #Display the overload
     print("Overload: ", end='')
